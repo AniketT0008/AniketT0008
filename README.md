@@ -2,14 +2,13 @@
 
 **Engineering I Co-op at McMaster University · Expected graduation: 2030 · Robotics · Embedded Systems · Applied AI**
 
-I build and test systems where software meets hardware: robot vision, embedded firmware, edge-AI payloads, and practical AI tools.
+I build and test systems where software meets hardware: robot vision, embedded firmware, and practical AI tools.
 
 [Portfolio](https://aniketthakur.vercel.app) · [LinkedIn](https://www.linkedin.com/in/aniket-thakur-551475370/) · [Email](mailto:aniketthakur20008@gmail.com)
 
 ## Hardware & robotics
 
-- **MAC RoboMaster — Computer Vision Member:** contributing to the Python vision stack on an Orange Pi for object detection and target tracking on the autonomous Sentry robot.
-- **AIAA McMaster FIRESAT — Edge AI Member:** scoping edge software for a high-altitude balloon wildfire-detection payload; model adaptation is not yet validated.
+- **IEEE McMaster** — student involvement at McMaster University.
 - **[Gesture-Controlled Robot](https://github.com/AniketT0008/gesture-controlled-robot):** hand landmarks and a compact classifier turn webcam gestures into Wi-Fi commands for an ESP32 robot.
 - **Competition Robotics:** 1st place in [Maze](https://github.com/AniketT0008/maze-solving-robot) and 2nd place in [Sumo](https://github.com/AniketT0008/sumo-robot) in 2024.
 - **[PID Self-Balancing Robot](https://github.com/AniketT0008/pid-self-balancing-robot):** ESP32 pitch estimation and live PID tuning; a matched-motor retest is next.
