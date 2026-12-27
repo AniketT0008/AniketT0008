@@ -17,7 +17,7 @@ I build and test systems where software meets hardware: robot vision, embedded f
 ## Hackathon projects
 
 - **[ProjectForge AI](https://github.com/AniketT0008/portfolio-builder)** — hackathon-built full-stack app that turns project files into résumé bullets, interview stories, and technical docs. [Live app](https://portfolio-builder-fawn.vercel.app)
-- **[Aurora AI](https://github.com/AniketT0008/Aurora-AI)** — hackathon-built multi-agent decision-support prototype using FastAPI. [Demo](https://aurora-ai-o2f6.onrender.com/)
+- **[Aurora AI](https://github.com/AniketT0008/Aurora-AI)** — hackathon-built multi-agent decision-support prototype using FastAPI.
 - **[QueueMerger](https://github.com/AniketT0008/QueueMerger)** — groups repeated office-hour questions into root-cause clusters. [Demo](https://anikett0008.github.io/QueueMerger/)
 - **[Synapse](https://github.com/AniketT0008/adaptive-study-engine)** — CUTC Transform Hackathon 2026 submission using SM-2 spaced repetition. [Live app](https://AniketT0008.github.io/adaptive-study-engine/)
 
