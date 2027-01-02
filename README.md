@@ -9,13 +9,13 @@ I build robots and write firmware. My first competition robots followed maze wal
 ## Embedded systems and robotics
 
 - **[STM32 custom firmware](https://aniketthakur.vercel.app/projects/stm32-firmware)** — I wrote register-level C for a NUCLEO-F446RE and a Python validation client. Two of three 10,000-command runs passed all 90,000 line checks. In the failed run, the receive queue dropped bytes even though the UART reported no overrun. [Firmware](https://github.com/AniketT0008/STM32-Custom-Firmware/blob/main/Firmware-Validation/main.c) · [Test client](https://github.com/AniketT0008/STM32-Custom-Firmware/blob/main/Firmware-Validation/validate_burst.py) · [Bench report](https://github.com/AniketT0008/STM32-Custom-Firmware/blob/main/Firmware-Validation/VALIDATION.md)
-- **[Gesture-controlled robot](https://github.com/AniketT0008/gesture-controlled-robot)** — I designed the architecture, built and wired the robot and troubleshot the hardware. AI generated the software. [Watch the demonstrations](https://aniketthakur.vercel.app/projects/gesture-controlled-robot).
+- **[Gesture-controlled robot](https://github.com/AniketT0008/gesture-controlled-robot)** — I designed the architecture, built and wired the robot and troubleshot the hardware. [Watch the demonstrations](https://aniketthakur.vercel.app/projects/gesture-controlled-robot).
 - **[Maze](https://github.com/AniketT0008/maze-solving-robot) and [sumo](https://github.com/AniketT0008/sumo-robot)** — I independently built and programmed both school robots. They placed first and second respectively in 2024.
-- **[Balancing robot](https://github.com/AniketT0008/pid-self-balancing-robot)** — I built and debugged the hardware with an ESP32, MPU-6050 and L298N. The firmware was AI-generated. Reliable balance remains an open problem.
+- **[Balancing robot](https://github.com/AniketT0008/pid-self-balancing-robot)** — I built and debugged the hardware with an ESP32, MPU-6050 and L298N. Reliable balance remains an open problem.
 
 ## Team hackathons
 
-I worked on these prototypes with teammates using AI-generated code.
+I worked on these prototypes with teammates.
 
 - **[ProjectForge AI](https://github.com/AniketT0008/portfolio-builder)** — hackathon-built full-stack app that turns project files into résumé bullets, interview stories, and technical docs. [Live app](https://portfolio-builder-fawn.vercel.app)
 - **[Aurora AI](https://github.com/AniketT0008/Aurora-AI)** — hackathon-built multi-agent decision-support prototype using FastAPI.
